@@ -5,5 +5,5 @@ Welcome To Chauncy's Website
 Hello it's Chauncy and I'm cold
 
 ![Image]
-(<img width="311" height="552" alt="730868D3-E936-4753-9DC2-96E036BA63F4_4_5005_c" src="https://github.com/user-attachments/assets/401e0af0-30dc-4594-b0c6-027767f82710" />
+(<img width="360" height="360" alt="5C7067C4-033D-4E3F-9B46-F6856505216C_4_5005_c" src="https://github.com/user-attachments/assets/bad9b062-2181-4fd5-a8d9-370f430a5f0d" />
 ) 
